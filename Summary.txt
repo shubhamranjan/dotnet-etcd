@@ -1,22 +1,22 @@
 Summary
-  Generated on: 12/04/2026 - 18:16:47
-  Coverage date: 12/04/2026 - 18:15:58 - 12/04/2026 - 18:16:45
+  Generated on: 12/29/2026 - 16:35:10
+  Coverage date: 12/29/2026 - 16:34:27 - 12/29/2026 - 16:35:09
   Parser: MultiReport (2x Cobertura)
   Assemblies: 1
   Classes: 14
   Files: 23
   Line coverage: 96.9%
-  Covered lines: 2225
-  Uncovered lines: 71
+  Covered lines: 2227
+  Uncovered lines: 69
   Coverable lines: 2296
   Total lines: 6109
-  Branch coverage: 84.1% (357 of 424)
-  Covered branches: 357
+  Branch coverage: 84.4% (358 of 424)
+  Covered branches: 358
   Total branches: 424
   Method coverage: 100% (304 of 304)
-  Full method coverage: 92.4% (281 of 304)
+  Full method coverage: 92.7% (282 of 304)
   Covered methods: 304
-  Fully covered methods: 281
+  Fully covered methods: 282
   Total methods: 304
 
 dotnet-etcd                                                     96.9%
@@ -33,4 +33,4 @@ dotnet-etcd                                                     96.9%
   dotnet_etcd.multiplexer.Connection                             100%
   dotnet_etcd.Watcher                                           98.6%
   dotnet_etcd.WatchEvent                                         100%
-  dotnet_etcd.WatchManager                                      91.8%
+  dotnet_etcd.WatchManager                                      92.2%
